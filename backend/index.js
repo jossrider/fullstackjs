@@ -1,4 +1,4 @@
-import express from 'express'
+import express, { json } from 'express'
 import dotenv from 'dotenv'
 import conectarDB from './config/db.js'
 import veterinarioRoutes from './routes/veterinarioRoutes.js'
@@ -6,6 +6,8 @@ import veterinarioRoutes from './routes/veterinarioRoutes.js'
 const app = express()
 
 dotenv.config()
+
+app.use(express.json())
 
 conectarDB()
 
